@@ -69,6 +69,11 @@ bloaty-output-file:
   default: 'bloaty-output'
   required: true
 
+bloaty-repository:
+  description: The GitHub repository (owner/name) to clone bloaty from.
+  default: 'google/bloaty'
+  required: false
+
 cache-bloaty:
   description: Cache the bloaty executable for faster builds.
   default: 'false'
