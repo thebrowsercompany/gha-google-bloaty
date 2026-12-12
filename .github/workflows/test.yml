@@ -4,9 +4,8 @@ on:
   workflow_dispatch:
 
 env:
-  # TODO: Switch back to google/bloaty once https://github.com/google/bloaty/pull/530 is merged.
-  BLOATY_REPOSITORY: thebrowsercompany/bloaty
-  BLOATY_VERSION: 4a4fb505cb0ca9f2d716c7c79ddd2f87f20248e3
+  BLOATY_REPOSITORY: google/bloaty
+  BLOATY_VERSION: 30e17acda2a338c8a1c5418bf5914a948efcfcb1
 
 # The tests below won't fail as long as bloaty runs succesfully.
 # Eyeball the bloaty output at the end of each job and make sure
